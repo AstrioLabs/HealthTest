@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mentality</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Screen 1: Landing -->
+    <div id="screen-0" class="screen active">
+        <h1 class="title">Mentality</h1>
+        <div class="illustration landing-illustration">🧠</div>
+        <p class="subtitle">Try our new test to check your mental health</p>
+        <button class="primary-btn" onclick="nextScreen()">Continue to test</button>
+    </div>
+
+    <!-- Screen 2: Question 1 -->
+    <div id="screen-2" class="screen question-screen">
+        <h1 class="title">Mentality</h1>
+        <p class="health-subtitle">Health test</p>
+        <h2 class="question">How energetic do you feel today?</h2>
+        <div class="image-grid">
+            <div class="image-option" data-answer="1" onclick="selectAnswer(2, 1)"><div class="emoji">😴</div></div>
+            <div class="image-option" data-answer="2" onclick="selectAnswer(2, 2)"><div class="emoji">😐</div></div>
+            <div class="image-option" data-answer="3" onclick="selectAnswer(2, 3)"><div class="emoji">😊</div></div>
+            <div class="image-option" data-answer="4" onclick="selectAnswer(2, 4)"><div class="emoji">😍</div></div>
+        </div>
+    </div>
+
+    <!-- Screen 3: Question 2 -->
+    <div id="screen-3" class="screen question-screen">
+        <h1 class="title">Mentality</h1>
+        <p class="health-subtitle">Health test</p>
+        <h2 class="question">How focused is your mind?</h2>
+        <div class="image-grid">
+            <div class="image-option" data-answer="1" onclick="selectAnswer(3, 1)"><div class="emoji">😴</div></div>
+            <div class="image-option" data-answer="2" onclick="selectAnswer(3, 2)"><div class="emoji">😐</div></div>
+            <div class="image-option" data-answer="3" onclick="selectAnswer(3, 3)"><div class="emoji">😊</div></div>
+            <div class="image-option" data-answer="4" onclick="selectAnswer(3, 4)"><div class="emoji">😍</div></div>
+        </div>
+    </div>
+
+    <!-- Screen 4: Question 3 -->
+    <div id="screen-4" class="screen question-screen">
+        <h1 class="title">Mentality</h1>
+        <p class="health-subtitle">Health test</p>
+        <h2 class="question">How calm do you feel?</h2>
+        <div class="image-grid">
+            <div class="image-option" data-answer="1" onclick="selectAnswer(4, 1)"><div class="emoji">😴</div></div>
+            <div class="image-option" data-answer="2" onclick="selectAnswer(4, 2)"><div class="emoji">😐</div></div>
+            <div class="image-option" data-answer="3" onclick="selectAnswer(4, 3)"><div class="emoji">😊</div></div>
+            <div class="image-option" data-answer="4" onclick="selectAnswer(4, 4)"><div class="emoji">😍</div></div>
+        </div>
+    </div>
+
+    <!-- Screen 5: Question 4 -->
+    <div id="screen-5" class="screen question-screen">
+        <h1 class="title">Mentality</h1>
+        <p class="health-subtitle">Health test</p>
+        <h2 class="question">How happy are you feeling?</h2>
+        <div class="image-grid">
+            <div class="image-option" data-answer="1" onclick="selectAnswer(5, 1)"><div class="emoji">😴</div></div>
+            <div class="image-option" data-answer="2" onclick="selectAnswer(5, 2)"><div class="emoji">😐</div></div>
+            <div class="image-option" data-answer="3" onclick="selectAnswer(5, 3)"><div class="emoji">😊</div></div>
+            <div class="image-option" data-answer="4" onclick="selectAnswer(5, 4)"><div class="emoji">😍</div></div>
+        </div>
+    </div>
+
+    <!-- Screen 6: Results -->
+    <div id="screen-6" class="screen results-screen">
+        <h1 class="title">Mentality</h1>
+        <div class="illustration results-illustration">💖</div>
+
+        <!-- Pink pulsing button -->
+        <button class="primary-btn pulse-btn pink-btn" id="results-btn">
+            Learn more about the results
+        </button>
+
+        <!-- Falling hearts overlay -->
+        <div id="hearts-container"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
